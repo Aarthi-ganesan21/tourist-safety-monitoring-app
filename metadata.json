@@ -1,0 +1,5 @@
+{
+  "name": "Smart Tourist Safety Monitoring & Incident Response System",
+  "description": "A comprehensive safety system for tourists featuring live GPS tracking, geo-fencing, emergency alerts, and incident reporting.",
+  "requestFramePermissions": ["geolocation"]
+}
